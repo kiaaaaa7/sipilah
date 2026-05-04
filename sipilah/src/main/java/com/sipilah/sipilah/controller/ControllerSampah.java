@@ -8,11 +8,11 @@ import com.sipilah.sipilah.model.Transaksi;
 import com.sipilah.sipilah.service.LayananSampah;
 
 @Controller
-public class KontrollerSampah {
+public class ControllerSampah {
 
     private final LayananSampah service;
 
-    public KontrollerSampah(LayananSampah s) {
+    public ControllerSampah(LayananSampah s) {
         this.service = s;
     }
 
