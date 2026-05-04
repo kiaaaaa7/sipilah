@@ -1,0 +1,69 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>SiPilah</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h1>🌿 SiPilah</h1>
+
+    <!-- FLOATING BUBBLE -->
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <!-- ================= USER ================= -->
+    <div class="card">
+      <h2>Input Pengguna</h2>
+      <form action="/saveUser" method="post">
+        <input type="text" name="nama" placeholder="Nama" />
+        <input type="text" name="alamat" placeholder="Alamat" />
+        <input type="text" name="noTelepon" placeholder="No HP" />
+        <input type="text" name="rtRw" placeholder="RT/RW" />
+        <button type="submit">Simpan</button>
+      </form>
+    </div>
+
+    <!-- ================= TRANSAKSI ================= -->
+    <div class="card">
+      <h2>Input Transaksi</h2>
+      <form action="/save" method="post">
+        <input type="text" name="berat" placeholder="Berat (kg)" />
+        <input type="text" name="keterangan" placeholder="Jenis Sampah" />
+        <input type="text" name="tanggalSetor" placeholder="Tanggal" />
+        <button type="submit">Simpan</button>
+      </form>
+    </div>
+
+    <!-- ================= TABEL ================= -->
+    <div class="card table-card">
+      <h2>Data Transaksi</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Berat</th>
+            <th>Keterangan</th>
+            <th>Tanggal</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr th:each="t : ${transaksi}">
+            <td th:text="${t.id}"></td>
+            <td th:text="${t.berat}"></td>
+            <td th:text="${t.keterangan}"></td>
+            <td th:text="${t.tanggalSetor}"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ================= TOTAL ================= -->
+    <div class="card total-card">
+      <h2>Total Sampah</h2>
+      <p th:text="${total} + ' kg'"></p>
+    </div>
+  </body>
+</html>

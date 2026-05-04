@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f8f5f2, #e8d9c5);
+}
+
+/* ================= TITLE ================= */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #6b4f3b;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  margin: 20px auto;
+  padding: 20px;
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= INPUT ================= */
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #f5f0ea;
+}
+
+/* ================= BUTTON ================= */
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #b08968;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #b08968;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  background: white;
+}
+
+tr:hover {
+  background: #f2e6d9;
+}
+
+/* ================= TOTAL ================= */
+.total-card p {
+  font-size: 24px;
+  text-align: center;
+  color: #5c4033;
+}
+
+/* ================= BUBBLE ================= */
+.bubble {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  background: rgba(176, 137, 104, 0.3);
+  border-radius: 50%;
+  animation: float 6s infinite ease-in-out;
+}
+
+.bubble:nth-child(1) {
+  top: 20%;
+  left: 10%;
+}
+.bubble:nth-child(2) {
+  top: 50%;
+  left: 80%;
+}
+.bubble:nth-child(3) {
+  top: 70%;
+  left: 30%;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+}
